@@ -34,6 +34,6 @@ Art Book 3:2 has 3 images that are used to display artwork for a given system in
 
 **Additional notes:** 
 
-- [system] noted in the above filenames should be the value from the "theme" property for your system in es_systems.cfg
+- [system] noted in the above filenames should be the value from the "theme" property for a given system in es_systems.cfg
   - Using GameBoy as an example... your image filenames would start with "gb" because that is the value listed under for Gameboy under "theme" in es_systems.cfg
 
