@@ -32,3 +32,8 @@ Art Book 3:2 has 3 images that are used to display artwork for a given system in
    - Review the existing full screen background images to get a sense of the overall aesthetic to follow for full screen background art.
    - Keep in mind a system logo will display over the center of your image within a bounding box of 264w x 136h.  Please try to make sure key aspects of your art are not hidden behind that box.
 
+**Additional notes:** 
+
+- [system] noted in the above filenames should be the value from the "theme" property for your system in es_systems.cfg
+  - Using GameBoy as an example... your image filenames would start with "gb" because that is the value listed under for Gameboy under "theme" in es_systems.cfg
+
