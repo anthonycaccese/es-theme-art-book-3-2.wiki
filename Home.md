@@ -2,8 +2,8 @@
 
 Any contributions are welcome and greatly appreciated. If you are interested in contributing there are a few guidelines that should be followed for your contribution to be accepted.
 
-1. Please create your own fork from the main branch of this repo and create a feature branch in that fork for any contributions.
-2. Submit a pull request of your tested changes to the main branch for integration and provide a detailed description of your change to aid in integration testing.
+1. Please fork the main branch of this repo and create a feature branch in your fork for any contributions.
+2. Submit a pull request of your tested changes to the main branch for integration and provide a detailed description of your change to help with integration testing.
 3. All contributions are to be licensed as GPLv2 or later and marked when possible.
 
 ### Contributing System Artwork
