@@ -22,7 +22,7 @@ Art Book 3:2 has 3 images that are used to display artwork for a given system in
    - The centered background image displayed on the system view when a user has "Background Art" set to "Centered" under Theme Options
    - Must be a flattened .PNG image (no layers please)
    - Size should be 134w x 320h
-   - Please use the mask shape located here to mask your artwork and export the png with background transparency for the area outside of the mask.
+   - Please use the mask shape located in _"_inc/resources/background-art-centered-mask.svg"_ to mask your artwork and export the png with background transparency for the area outside of the mask.
    - Keep in mind a system logo will display over the center of your image within a bounding box of 264w x 136h.  Please try to make sure key aspects of your art are not hidden behind that box.
 3. _**[system]-art-fs.jpg**_
    - The full screen background image displayed on the system view when a user has "Background Art" set to "Full Screen" under Theme Options
