@@ -10,6 +10,8 @@ Any contributions are welcome and greatly appreciated. If you are interested in 
 
 Art Book 3:2 has 3 images that are used to display artwork for a given system in EmulationStation
 
+![](https://github.com/anthonycaccese/es-theme-art-book-3-2/raw/main/_inc/resources/art-book-system-art-images.png)
+
 1. **_[system].svg_**
    - The logo used to display a systems name
    - Must be an .SVG image
