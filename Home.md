@@ -9,21 +9,20 @@ Any contributions are welcome and greatly appreciated. If you are interested in 
 ### Contributing System Artwork
 
 Art Book 3:2 has 3 images that are used to display artwork for a given system in EmulationStation
-1. [system].svg
+1. **_[system].svg_**
    - The logo used to display a systems name
    - Must be an .SVG image
    - All shapes and embedded fonts must be converted to paths
    - Bitmaps are not allowed
-   - Color for all paths should be #ffffff
-2. [system]-art.png
+   - The fill color for all paths should be set to #ffffff
+2. **_[system]-art.png_**
    - The centered background image displayed on the system view when a user has "Background Art" set to "Centered" under Theme Options
    - Must be a flattened .PNG image (no layers please)
-   - Size should be 134w x 480h
+   - Size should be 134w x 320h
    - Please use the mask shape located here to mask your artwork and export the png with background transparency for the area outside of the mask.
-   - Keep in mind a system logo will display over the center of your image within a bounding box of 
-3. [system]-art-fs.jpg
+   - Keep in mind a system logo will display over the center of your image within a bounding box of 264w x 136h.  Please try to make sure key aspects of your art are not hidden behind that box.
+3. _**[system]-art-fs.jpg**_
    - The full screen background image displayed on the system view when a user has "Background Art" set to "Full Screen" under Theme Options
    - Must be a .JPG image
-   - Size should be 134w x 480h
-   - Please use the mask image supplied in the theme here to mask your artwork to match the rest of the centered backgrounds
-   - Also keep in mind a system logo will display over the center of your image within a bounding box of 
+   - Size should be 480w x 320h
+   - Keep in mind a system logo will display over the center of your image within a bounding box of 264w x 136h.  Please try to make sure key aspects of your art are not hidden behind that box.
