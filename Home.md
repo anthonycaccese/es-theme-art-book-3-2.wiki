@@ -9,6 +9,7 @@ Any contributions are welcome and greatly appreciated. If you are interested in 
 ### Contributing System Artwork
 
 Art Book 3:2 has 3 images that are used to display artwork for a given system in EmulationStation
+
 1. **_[system].svg_**
    - The logo used to display a systems name
    - Must be an .SVG image
@@ -26,3 +27,4 @@ Art Book 3:2 has 3 images that are used to display artwork for a given system in
    - Must be a .JPG image
    - Size should be 480w x 320h
    - Keep in mind a system logo will display over the center of your image within a bounding box of 264w x 136h.  Please try to make sure key aspects of your art are not hidden behind that box.
+
